@@ -4,16 +4,16 @@
   "allowed": "short_only",
   "close_mode": "SOFT_CLOSE",
   "ttl_hours": 26,
-  "price": 44580.17,
+  "price": 46922.68,
   "components": {
     "onchain": {
-      "mvrv": 0.718,
-      "mvrv_z": -0.94,
-      "nupl": -0.393,
+      "mvrv": 0.757,
+      "mvrv_z": -0.811,
+      "nupl": -0.322,
       "bias": "bear",
       "regime": "bear",
       "score": -1,
-      "price": 44580.17
+      "price": 46922.68
     },
     "derivatives": {
       "funding_rate": 0.0,
